@@ -61,11 +61,11 @@ LAST = ["Almeida", "Brennan", "Castillo", "Dubois", "Eriksen", "Fischer", "Gupta
         "Iyer", "Jovanovic", "Kim", "Lopez", "Mensah", "Novak", "Olsen", "Park", "Reyes", "Santos", "Torres", "Ueda",
         "Vogel", "Walsh", "Young", "Zhang"]
 PERSONAS = {  # self-rating bias, confidence style, "I don't know" use, think time (ms), care (P multiplier)
-    "calibrated":     dict(bias=0.2, conf="calibrated", dk=0.05, think=(150, 500), care=1.00),
-    "overconfident":  dict(bias=1.4, conf="high", dk=0.00, think=(60, 250), care=0.95),
-    "underconfident": dict(bias=-0.8, conf="low", dk=0.10, think=(300, 900), care=1.00),
-    "honest":         dict(bias=0.0, conf="calibrated", dk=0.60, think=(200, 700), care=1.00),
-    "speedrunner":    dict(bias=0.8, conf="random", dk=0.00, think=(15, 70), care=0.80),
+    "calibrated":     dict(bias=0.2, conf="calibrated", dk=0.05, think=(10, 30), care=1.00),
+    "overconfident":  dict(bias=1.4, conf="high", dk=0.00, think=(10, 25), care=0.95),
+    "underconfident": dict(bias=-0.8, conf="low", dk=0.10, think=(15, 40), care=1.00),
+    "honest":         dict(bias=0.0, conf="calibrated", dk=0.60, think=(10, 30), care=1.00),
+    "speedrunner":    dict(bias=0.8, conf="random", dk=0.00, think=(5, 20), care=0.80),
 }
 EVENTS = (["reload"] * 5 + ["switch"] * 3 + ["switch_stale"] * 1 + ["blip"] * 2 + ["abandon"] * 3)
 PER_CAT = {"quick": 5, "standard": 8, "deep": 12}
@@ -285,9 +285,9 @@ class Bot:
         label_to_id = {c["label"]: c["id"] for c in json.loads(pg.evaluate("JSON.stringify(QuantSkill.app.state.bank.categories)"))}
         for el in pg.query_selector_all(".qs-pick"):
             want = label_to_id[el.query_selector(".qs-pick-label").inner_text()] in p["cats"]
-            if (el.get_attribute("aria-pressed") == "true") != want: el.click(force=True)
-        pg.click(f'.qs-seg.is-lg button[data-v="{p["length"]}"]')
-        pg.click(".qs-setup-foot .qs-btn")
+            if (el.get_attribute("aria-pressed") == "true") != want: el.evaluate("e => e.click()")
+        pg.locator(f'.qs-seg.is-lg button[data-v="{p["length"]}"]').evaluate("e => e.click()")
+        pg.locator(".qs-setup-foot .qs-btn").evaluate("e => e.click()")
         pg.wait_for_selector(".qs-rate-card")
         bias = self.persona["bias"] + TEAM_BIAS.get(p["team"], 0)
         for card in pg.query_selector_all(".qs-rate-card"):
@@ -301,7 +301,7 @@ class Bot:
             state = self.next_state()
             if state == "results": break
             if state == "inter":
-                self.wait(250, 600); self.page.click(".qs-inter .qs-btn"); self.page.wait_for_timeout(450); continue
+                self.wait(40, 80); self.page.click(".qs-inter .qs-btn"); self.page.wait_for_timeout(120); continue
             # a question is on screen
             if self.answered == p["event_at"] and p["event"] != "none" and not p.get("event_done"):
                 p["event_done"] = True
@@ -310,13 +310,13 @@ class Bot:
                 continue
             self.answer()
         self.page.wait_for_selector(".qs-results", timeout=20000)
-        self.wait(900)
+        self.wait(300)
         dest = OUT / "reports" / slug(p["team"]); dest.mkdir(parents=True, exist_ok=True)
         with self.page.expect_download(timeout=60000) as dl:
             self.page.click("text=Download PDF report")
         pdf = dest / f"{slug(p['name'])}.pdf"
         dl.value.save_as(pdf)
-        self.wait(1200)    # let the PDF archive message reach the server
+        self.wait(400)    # let the PDF archive message reach the server
         summ = json.loads(self.page.evaluate("JSON.stringify(QuantSkill.app.state.lastResult.summary)"))
         status = self.page.inner_text(".qs-save-status")
         self.close_page(); self.ctx.close()
@@ -383,7 +383,7 @@ class Bot:
             pg.click(".qs-stake.is-" + self.confidence(prob))
         pg.wait_for_selector(".qs-feedback .qs-btn", timeout=20000)
         self.answered += 1
-        self.wait(60, 220)
+        self.wait(20, 50)
         pg.click(".qs-feedback .qs-btn")
 
     def confidence(self, prob):

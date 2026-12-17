@@ -17,7 +17,7 @@ Loudness: the teaser is −14 LUFS integrated (streaming / social level). The la
 
 All footage is the real app (version 2.3: scores from 0 to 10, multi-step scenarios, 0–5 interview ratings),
 recorded from the standalone HTML build and from the Shiny front-end. There are no mock-ups. The people and results
-are simulated: "Alex Morgan" (six areas: R, Git, CDISC, Clinical Trials, PK/PD and Async), the interview candidate,
+are simulated: "Alex Morgan" (six areas: R, Git, SAS, Shiny, Software Engineering and Async), the interview candidate,
 and the 47-person team dashboard, which comes from the simulated cohort in `examples/simulated-cohort/`.
 The IRT chart in the launch film is illustrative.
 
@@ -30,7 +30,7 @@ reality-check radar → PDF fan ("One PDF. Every skill.") → team dashboard →
 **Launch film** (cut to the voice-over):
 
 1. The problem: self-ratings are generous.
-2. Predict: set-up and self-rating from 0 to 10 for six of the twelve areas.
+2. Predict: set-up and self-rating from 0 to 10 for six of the seven areas.
 3. Prove: adaptive questions, a multi-step scenario, and an IRT estimate that sharpens with each answer.
 4. Confidence stakes.
 5. Reality check: predicted vs measured, the profile and radar, and a PDF for every skill category.

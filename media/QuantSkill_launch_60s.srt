@@ -12,7 +12,7 @@ QuantSkill measures instead.
 
 4
 00:00:11,084 --> 00:00:22,229
-First, you predict your score in each area you choose, from 0 to 10: R, Git, CDISC, clinical trials, PK/PD, async work and more.
+First, you predict your score in each area you choose, from 0 to 10: R, Git, SAS, Shiny, software engineering, async work and more.
 
 5
 00:00:22,379 --> 00:00:30,591

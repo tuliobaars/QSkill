@@ -292,7 +292,7 @@ def readme_rows(category_ids: list[str]) -> list[tuple[str, str]]:
         ("Quality checklist", "• One clearly correct answer (or a clear best answer for sjt). • Distractors are plausible and of "
                               "similar length. • Avoid 'all of the above' and negations. • Test understanding, not trivia. "
                               "• Explanations teach. • Ask a colleague to answer it blind before activating it. "
-                              "• Regulatory content (ICH, FDA, EMA, CDISC versions) changes: review it when guidance is revised."),
+                              "• Platform and package versions evolve: review items when tooling or standards change."),
     ]
 
 

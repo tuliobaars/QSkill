@@ -128,7 +128,7 @@
   } });
   S.text({ t0: 26.25, t1: 30, size: 'xl', cls: 'on-dark', y: 540, lines: [[['QuantSkill', '']]], by: 'char', stagger: 0.035, dur: 0.5, out: 'fade', outDur: 0.6 });
   S.text({ t0: 26.9, t1: 30, size: 'md', cls: 'on-dark', y: 690, lines: [[['Skills, ', ''], ['measured.', 'grad']]], stagger: 0.12, dur: 0.6, out: 'fade', outDur: 0.6 });
-  S.text({ t0: 27.6, t1: 30, size: 'eyebrow', cls: 'muted', y: 800, lines: [[['12 skill areas  ·  Programming  ·  Clinical & regulatory  ·  Collaboration', '']]], stagger: 0.02, dur: 0.5, anim: 'blur', out: 'fade', outDur: 0.6 });
+  S.text({ t0: 27.6, t1: 30, size: 'eyebrow', cls: 'muted', y: 800, lines: [[['7 skill areas  ·  Programming & engineering  ·  Collaboration', '']]], stagger: 0.02, dur: 0.5, anim: 'blur', out: 'fade', outDur: 0.6 });
   S.flash(26.0, 0.4, '#fff', 0.3);
   S.punch([26.0], 0.04, 0.6);
 })();

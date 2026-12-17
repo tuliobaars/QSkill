@@ -149,7 +149,7 @@ def g_landing():
 
 
 # Six areas from the three groups; R and Git come first, so the first two area interstitials are R and Git.
-AREAS = ("R Programming", "Git & Version Control", "CDISC Standards", "Clinical Trials", "PK/PD", "Async Collaboration")
+AREAS = ("R Programming", "Git & Version Control", "SAS Programming", "Shiny", "Software Engineering", "Async Collaboration")
 
 
 # The adaptive engine may pick a scenario at any point of an area. For a repeatable edit, scenarios are asked only
@@ -275,7 +275,7 @@ def finish_assess(r, cur):
     until_inter()
     r.set_out(out("inter_git")); r.rec(4200)
     r.page.click(".qs-inter .qs-btn"); r.idle(700)
-    for _ in range(3):                                       # CDISC, Clinical Trials, PK/PD
+    for _ in range(3):                                       # SAS, Shiny, Software Engineering
         until_inter(); r.idle(1500); r.page.click(".qs-inter .qs-btn"); r.idle(700)
     until_inter()
     r.idle(4000)

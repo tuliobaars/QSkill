@@ -207,7 +207,7 @@
   } });
   S.text({ abs: true, t0: t10 - 0.1, t1: 60, size: 'xl', y: 540, lines: [[['QuantSkill', '']]], by: 'char', stagger: 0.035, dur: 0.55, out: 'none' });
   S.text({ abs: true, t0: W('s10', 'Skills,', t10 + 1.0) - 0.05, t1: 60, size: 'md', y: 690, lines: [[['Skills, ', ''], ['measured.', 'grad']]], stagger: 0.35, dur: 0.7, out: 'none' });
-  S.text({ abs: true, t0: t10 + 2.4, t1: 60, size: 'eyebrow', cls: 'muted', y: 800, lines: [[['12 skill areas  ·  Programming  ·  Clinical & regulatory  ·  Collaboration', '']]], stagger: 0.02, dur: 0.6, anim: 'blur', out: 'none' });
+  S.text({ abs: true, t0: t10 + 2.4, t1: 60, size: 'eyebrow', cls: 'muted', y: 800, lines: [[['7 skill areas  ·  Programming & engineering  ·  Collaboration', '']]], stagger: 0.02, dur: 0.6, anim: 'blur', out: 'none' });
   S.text({ abs: true, t0: t10 + 3.2, t1: 60, size: 'eyebrow', cls: 'muted', y: 950, lines: [[['HTML  ·  Quarto  ·  Shiny      ', ''], ['quantskill::run_app()', '']]], stagger: 0.03, dur: 0.6, anim: 'blur', out: 'none' });
   S.custom({ t0: 58.6, t1: 60, z: 900, build: function (e) { e.style.background = '#fff'; }, update: function (e, lt) { e.style.opacity = prog(lt, 0, 1.4, 'io'); } });
 })();
