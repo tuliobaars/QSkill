@@ -92,9 +92,9 @@ def make_profiles(n: int, seed: int = 2026) -> list[dict]:
         length = rng.choices(["standard", "quick", "deep"], weights=[70, 20, 10])[0]
         cats = CATS[:] if rng.random() < 0.45 else ["r", "async"] + rng.sample(CATS[1:-1], rng.randint(2, 5))
         first, last = names[i].split(" ", 1)
-        profiles.append(dict(idx=i, name=names[i], email=f"{slug(first).lower()}.{slug(last).lower()}@example.org",
+        profiles.append(dict(idx=i, name=names[i], email="",
                              team=team, persona=personas[i], theta=theta, cats=[c for c in CATS if c in cats],
-                             length=length, event=events[i], event_at=rng.randint(4, 14), seed=rng.randint(1, 10**9)))
+                             length=length, event=events[i], event_at=rng.randint(4, 14), seed=rng.randint(1000, 9999)))
     return profiles
 
 

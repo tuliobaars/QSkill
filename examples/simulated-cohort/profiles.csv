@@ -1,51 +1,51 @@
-name,email,team,persona,length,categories,event,event_after_answers,status,answered,true_score_r,true_score_sas,true_score_git,true_score_shiny,true_score_software,true_score_tools,true_score_async,self_rating_r,self_rating_sas,self_rating_git,self_rating_shiny,self_rating_software,self_rating_tools,self_rating_async,measured_r,measured_sas,measured_git,measured_shiny,measured_software,measured_tools,measured_async,measured_problem_solving
-Ana Almeida,ana.almeida@example.org,Statistical Programming,calibrated,standard,r sas git shiny software tools async,none,11,finished,56,9.3,8.1,5.6,6.8,3.4,8.1,2.7,10,8,5,8,5,10,5,7.8,6.1,4.9,3.7,5.2,7.5,4.7,6.2
-Ben Haddad,ben.haddad@example.org,Quantitative Analytics,calibrated,standard,r git shiny software tools async,none,5,finished,48,3.8,4.5,0.8,3.4,1.1,2.2,5.0,5,,2,3,2,2,7,3.7,,0.1,4.4,1.4,1.3,5.1,3.3
-Chiara Okafor,chiara.okafor@example.org,Shiny Apps,overconfident,standard,r git tools async,none,7,finished,32,8.2,4.3,7.3,5.9,6.5,4.8,5.0,10,,10,,,8,7,5.2,,5.7,,,4.8,5.2,5.3
-Dev Varga,dev.varga@example.org,Data Engineering,speedrunner,quick,r sas git shiny software tools async,none,5,finished,35,2.6,4.4,5.3,2.1,5.3,2.5,5.5,4,5,7,6,6,4,6,2,3.5,3.2,1.1,4.8,5,3.6,1.9
-Elif Costa,elif.costa@example.org,Data Governance,calibrated,standard,r sas git shiny software tools async,none,5,finished,56,1.4,5.5,0.7,1.6,4.9,6.3,2.4,3,5,0,4,5,8,4,1.8,7.9,1.7,1.9,5.9,5,4,3.3
-Farah Jovanovic,farah.jovanovic@example.org,Data Science,underconfident,standard,r sas git shiny software tools async,abandon,5,abandoned,5,6.9,2.9,6.4,5.7,5.2,2.6,4.6,6,1,6,5,6,2,4,,,,,,,,
-Gabriel Reyes,gabriel.reyes@example.org,Platform & DevOps,calibrated,standard,r sas git shiny software tools async,none,10,finished,56,4.7,5.0,8.3,4.4,8.6,7.1,8.6,4,4,8,4,9,8,8,4.7,3.9,8,3.9,5.6,4.9,6,6.2
-Hana Zhang,hana.zhang@example.org,Graduate Programme,overconfident,quick,r git shiny tools async,none,6,finished,25,6.3,4.9,3.7,3.8,2.1,2.7,3.3,10,,9,9,,9,7,5.6,,2.3,5.6,,6.2,4.5,4.4
-Ivan Gupta,ivan.gupta@example.org,Remote Delivery Hub,calibrated,standard,r sas git shiny software tools async,none,11,finished,56,4.2,4.6,5.8,4.3,3.2,4.6,7.9,4,4,7,4,3,4,9,4.5,5.6,5.9,3.5,5.3,4.8,8.7,4.3
-Jia Nakamura,jia.nakamura@example.org,QC & Validation,calibrated,standard,r sas shiny tools async,reload,9,finished,40,4.2,5.1,4.5,2.2,5.4,5.9,4.5,5,5,,2,,6,6,4.6,4.1,,6.2,,4.2,4.8,6
-Kofi Uribe,kofi.uribe@example.org,Statistical Programming,speedrunner,standard,r sas shiny tools async,none,10,finished,48,3.8,6.1,5.9,2.9,6.0,5.4,2.5,6,7,7,5,,7,3,3.7,4.9,5.9,3.6,,5,0.5,1.6
-Lena Bakker,lena.bakker@example.org,Quantitative Analytics,calibrated,standard,r sas shiny tools async,none,4,finished,40,6.1,4.7,5.4,3.3,3.7,4.9,6.0,6,5,,4,,5,5,6.3,4.1,,3,,3.9,8.6,7.5
-Mateo Iyer,mateo.iyer@example.org,Shiny Apps,calibrated,standard,r sas shiny software tools async,reload,10,finished,48,5.9,4.1,10.0,9.7,8.0,5.9,7.1,6,6,,10,9,7,7,4.7,4,,6.7,8.7,5.1,5.8,5.9
-Nadia Park,nadia.park@example.org,Data Engineering,honest,standard,r sas git shiny software tools async,none,9,finished,56,3.3,1.3,6.9,3.9,6.8,0.7,4.3,3,2,6,4,9,1,5,3.1,0.6,6.3,3.4,6.4,1.1,5.1,2.2
-Omar Young,omar.young@example.org,Data Governance,overconfident,quick,r sas git shiny software tools async,none,4,finished,35,3.5,8.2,4.1,2.0,8.0,7.3,4.5,7,10,7,6,10,10,7,3.1,5.8,6.7,2,5.4,5.4,4.5,5.4
-Priya Fischer,priya.fischer@example.org,Data Science,speedrunner,standard,r sas shiny software tools async,reload,9,finished,48,7.4,8.1,7.5,6.4,6.4,5.5,5.3,10,10,,8,8,9,8,8.9,8.1,,4.1,4.1,3.5,7.3,4.5
-Quentin Moreau,quentin.moreau@example.org,Platform & DevOps,honest,standard,r sas git shiny software tools async,none,8,finished,56,4.1,2.0,7.5,4.9,8.1,4.6,2.7,3,3,8,4,8,5,4,4.2,1.4,6.9,3,4.8,4.5,3.4,4.3
-Rosa Tanaka,rosa.tanaka@example.org,Graduate Programme,honest,quick,r sas shiny software tools async,none,14,finished,30,3.5,2.4,4.1,2.1,4.0,3.7,2.8,4,4,,5,7,6,5,3.6,1.2,,2.1,3.7,3.6,4.4,2.9
-Sven Abe,sven.abe@example.org,Remote Delivery Hub,overconfident,deep,r sas git shiny software tools async,abandon,8,abandoned,8,3.1,1.5,0.7,3.6,1.1,0.3,6.6,6,5,3,6,4,4,10,,,,,,,,
-Tara Hoffmann,tara.hoffmann@example.org,QC & Validation,calibrated,standard,r sas git shiny software tools async,switch_stale,11,finished,56,5.2,5.6,5.9,5.1,4.8,6.2,4.6,5,6,8,5,5,6,6,6,5,5.4,5.1,6,5.3,4.1,5.2
-Umar Olsen,umar.olsen@example.org,Statistical Programming,overconfident,standard,r sas git shiny software tools async,abandon,5,abandoned,5,7.5,9.1,5.5,4.6,5.8,8.1,6.7,10,10,9,8,10,10,10,,,,,,,,
-Vera Walsh,vera.walsh@example.org,Quantitative Analytics,calibrated,standard,r sas software tools async,none,6,finished,40,6.5,7.5,2.9,1.4,3.1,3.8,7.4,6,9,,,3,5,8,7.5,4.9,,,3.6,4.9,8.4,7.4
-Wei Eriksen,wei.eriksen@example.org,Shiny Apps,overconfident,standard,r sas git shiny software tools async,blip,10,finished,56,6.6,1.2,7.1,5.8,4.4,4.7,3.6,10,5,10,8,8,8,6,6.8,1.7,6.9,4.5,3.5,2.8,4.6,5
-Ximena Lindqvist,ximena.lindqvist@example.org,Data Engineering,underconfident,quick,r git shiny async,none,12,finished,20,6.3,6.0,7.1,6.3,8.3,5.9,4.6,4,,6,5,,,3,7.5,,7.3,6.2,,,3.7,5.7
-Yusuf Schmidt,yusuf.schmidt@example.org,Data Governance,overconfident,standard,r sas git shiny software tools async,none,13,finished,56,8.3,4.8,4.6,4.2,5.7,7.5,7.0,10,8,7,7,9,10,10,5.8,5,5.7,3.7,5.8,7.5,5.9,6.3
-Zoe Zimmermann,zoe.zimmermann@example.org,Data Science,speedrunner,standard,r git tools async,none,9,finished,32,10.0,2.8,7.8,7.5,6.0,4.3,5.2,10,,10,,,6,8,6.3,,1.5,,,4.5,3.8,3.5
-Aiko Garcia,aiko.garcia@example.org,Platform & DevOps,speedrunner,standard,r sas git shiny software tools async,none,10,finished,56,2.2,4.2,8.9,7.7,8.1,7.9,5.6,4,5,10,10,10,10,7,1.3,2.2,6.6,4.2,7.2,4.9,1.7,4.5
-Bruno Novak,bruno.novak@example.org,Graduate Programme,calibrated,quick,r sas shiny software tools async,none,11,finished,30,1.8,3.3,1.0,0.9,1.8,1.6,3.9,3,6,,4,2,5,5,4.6,6.8,,1.2,1.8,2,6.4,3.2
-Carmen Vogel,carmen.vogel@example.org,Remote Delivery Hub,overconfident,standard,r sas git shiny software tools async,reload,9,finished,56,2.7,2.5,3.9,2.9,3.7,3.9,5.1,6,5,6,5,6,8,8,2.2,3.5,2.5,4.2,3.7,4.1,3.4,1.8
-Dmitri Dubois,dmitri.dubois@example.org,QC & Validation,honest,standard,r sas git shiny software tools async,none,4,finished,56,4.8,5.5,5.8,2.8,6.1,5.3,2.5,4,6,7,2,6,5,1,4.3,5.5,8.7,0.9,8.2,3.7,2.6,3.1
-Esther Kowalski,esther.kowalski@example.org,Statistical Programming,overconfident,quick,r sas git shiny software tools async,blip,14,finished,35,6.2,5.8,6.4,4.6,5.4,4.2,2.8,9,8,9,7,9,7,7,3.5,2.2,6.1,3.9,6.1,5.2,1.3,3.8
-Felipe Rossi,felipe.rossi@example.org,Quantitative Analytics,calibrated,standard,r git shiny async,none,7,finished,40,6.0,7.0,2.1,2.3,4.5,5.0,6.3,6,9,2,2,,,8,5.9,5.7,3.3,4,,,6.7,5.6
-Greta Yilmaz,greta.yilmaz@example.org,Shiny Apps,underconfident,standard,r git tools async,switch,11,finished,32,8.9,2.9,5.9,6.3,7.2,4.7,5.1,8,,5,,,3,4,9.3,,7.7,,,5.8,3.9,6.6
-Hugo Ferreira,hugo.ferreira@example.org,Data Engineering,overconfident,standard,r sas git shiny software async,reload,8,finished,48,4.0,2.6,8.1,2.3,6.6,4.1,6.5,8,6,10,5,10,,10,2.1,1.5,4.8,2.3,8.7,,9.2,4.2
-Isabel Mensah,isabel.mensah@example.org,Data Governance,overconfident,standard,r sas git shiny software async,none,11,finished,48,4.4,6.8,4.7,3.3,5.5,7.5,4.0,6,9,7,6,7,,7,3.7,5.5,3.9,3.4,5.6,,3.8,3.8
-Jonas Ueda,jonas.ueda@example.org,Data Science,underconfident,standard,r git tools async,none,4,finished,32,5.3,4.3,5.4,5.5,2.8,5.9,3.2,4,,5,,,5,3,5.5,,5.1,,,5.1,4.9,4.1
-Keiko Castillo,keiko.castillo@example.org,Platform & DevOps,speedrunner,standard,r sas shiny software tools async,none,6,finished,56,5.3,4.1,7.1,5.0,9.8,7.1,4.0,6,7,9,7,10,9,6,3.3,3.8,6,3.9,7.9,3.8,1.1,4.4
-Luis Jensen,luis.jensen@example.org,Graduate Programme,honest,standard,r git shiny software async,none,9,finished,40,0.3,0.6,0.2,0.8,0.0,1.3,1.5,3,,2,4,3,,4,3.2,,0.9,1.5,0.9,,0.9,1.2
-Maya Quinn,maya.quinn@example.org,Remote Delivery Hub,honest,standard,r sas git shiny software tools async,none,9,finished,56,4.7,5.1,4.6,4.2,5.2,2.3,6.8,5,6,4,4,5,2,7,3.3,5.1,3.3,2.4,3.2,0.8,6,4.1
-Nils Xu,nils.xu@example.org,QC & Validation,underconfident,standard,r sas shiny software tools async,none,5,finished,48,4.2,5.3,3.3,1.6,7.4,5.2,3.9,1,2,,0,6,2,3,3.3,8.5,,2,5.8,6.1,5.6,4.2
-Olga Evans,olga.evans@example.org,Statistical Programming,speedrunner,quick,r sas git shiny software tools async,none,5,finished,35,5.3,6.8,4.1,2.8,3.3,5.0,5.5,6,8,4,3,4,6,7,3.1,6.9,3.5,2.9,4.3,2.2,4.7,4.8
-Pedro Lopez,pedro.lopez@example.org,Quantitative Analytics,calibrated,standard,r sas git shiny software tools async,none,10,finished,56,5.7,7.6,5.1,4.3,3.4,7.1,6.2,7,8,5,5,3,10,7,8.7,5.4,5.1,3.9,2.7,7.8,7.3,3.4
-Rahul Torres,rahul.torres@example.org,Shiny Apps,underconfident,standard,r sas git shiny software tools async,none,9,finished,56,5.8,3.5,4.6,6.4,7.6,3.2,5.3,4,3,4,5,6,2,3,7.1,2,4.8,6.3,5,4.2,4.4,4.4
-Sofia Brennan,sofia.brennan@example.org,Data Engineering,underconfident,standard,r sas git shiny software async,none,12,finished,48,5.6,4.8,8.4,3.8,8.7,4.7,5.4,5,3,6,3,8,,4,5.8,3,9,4,6.9,,5.5,6.6
-Tomas Ivanova,tomas.ivanova@example.org,Data Governance,honest,standard,r sas git shiny software tools async,switch,14,finished,56,3.2,9.0,3.6,3.5,5.7,9.2,5.8,4,8,4,2,6,7,6,4.7,8.1,4.7,3.4,5.8,7.9,5.6,5.6
-Ulla Petrov,ulla.petrov@example.org,Data Science,overconfident,standard,r sas git shiny software tools async,none,4,finished,56,5.2,1.9,4.4,5.0,4.1,2.9,3.9,10,5,8,8,7,6,8,5.2,3.6,5.8,5.9,3.1,1.2,1.8,3.5
-Viktor Wagner,viktor.wagner@example.org,Platform & DevOps,calibrated,standard,r sas git shiny software tools async,none,4,finished,56,5.2,3.2,9.0,6.7,8.3,10.0,10.0,6,5,9,7,8,9,10,5.8,1.7,8.1,8.3,7.3,9.1,9.3,8.1
-Wanjiru Duarte,wanjiru.duarte@example.org,Graduate Programme,overconfident,standard,r sas git shiny software tools async,none,10,finished,56,4.0,2.8,2.9,1.3,2.7,1.0,3.0,8,7,7,5,8,6,8,4.8,2.3,2.2,1.4,2,0.8,3.7,3.5
-Xavier Kim,xavier.kim@example.org,Remote Delivery Hub,underconfident,standard,r sas git shiny software tools async,none,10,finished,56,4.8,4.0,4.1,4.4,4.3,4.2,8.1,2,1,4,3,3,2,7,5.6,3.3,5.2,3.7,3.7,1.9,9.1,3.1
-Yara Santos,yara.santos@example.org,QC & Validation,overconfident,standard,r git shiny async,switch,4,finished,32,6.1,8.2,5.3,4.7,7.1,6.2,7.6,8,,7,8,,,9,4.6,,5,5.4,,,4.4,5.2
+name,team,persona,length,categories,event,event_after_answers,status,answered,true_score_r,true_score_sas,true_score_git,true_score_shiny,true_score_software,true_score_tools,true_score_async,self_rating_r,self_rating_sas,self_rating_git,self_rating_shiny,self_rating_software,self_rating_tools,self_rating_async,measured_r,measured_sas,measured_git,measured_shiny,measured_software,measured_tools,measured_async,measured_problem_solving
+Ana Almeida,Statistical Programming,calibrated,standard,r sas git shiny software tools async,none,11,finished,56,9.3,8.1,5.6,6.8,3.4,8.1,2.7,10,8,5,8,5,10,5,7.8,6.1,4.9,3.7,5.2,7.5,4.7,6.2
+Ben Haddad,Quantitative Analytics,calibrated,standard,r git shiny software tools async,none,5,finished,48,3.8,4.5,0.8,3.4,1.1,2.2,5.0,5,,2,3,2,2,7,3.7,,0.1,4.4,1.4,1.3,5.1,3.3
+Chiara Okafor,Shiny Apps,overconfident,standard,r git tools async,none,7,finished,32,8.2,4.3,7.3,5.9,6.5,4.8,5.0,10,,10,,,8,7,5.2,,5.7,,,4.8,5.2,5.3
+Dev Varga,Data Engineering,speedrunner,quick,r sas git shiny software tools async,none,5,finished,35,2.6,4.4,5.3,2.1,5.3,2.5,5.5,4,5,7,6,6,4,6,2,3.5,3.2,1.1,4.8,5,3.6,1.9
+Elif Costa,Data Governance,calibrated,standard,r sas git shiny software tools async,none,5,finished,56,1.4,5.5,0.7,1.6,4.9,6.3,2.4,3,5,0,4,5,8,4,1.8,7.9,1.7,1.9,5.9,5,4,3.3
+Farah Jovanovic,Data Science,underconfident,standard,r sas git shiny software tools async,abandon,5,abandoned,5,6.9,2.9,6.4,5.7,5.2,2.6,4.6,6,1,6,5,6,2,4,,,,,,,,
+Gabriel Reyes,Platform & DevOps,calibrated,standard,r sas git shiny software tools async,none,10,finished,56,4.7,5.0,8.3,4.4,8.6,7.1,8.6,4,4,8,4,9,8,8,4.7,3.9,8,3.9,5.6,4.9,6,6.2
+Hana Zhang,Graduate Programme,overconfident,quick,r git shiny tools async,none,6,finished,25,6.3,4.9,3.7,3.8,2.1,2.7,3.3,10,,9,9,,9,7,5.6,,2.3,5.6,,6.2,4.5,4.4
+Ivan Gupta,Remote Delivery Hub,calibrated,standard,r sas git shiny software tools async,none,11,finished,56,4.2,4.6,5.8,4.3,3.2,4.6,7.9,4,4,7,4,3,4,9,4.5,5.6,5.9,3.5,5.3,4.8,8.7,4.3
+Jia Nakamura,QC & Validation,calibrated,standard,r sas shiny tools async,reload,9,finished,40,4.2,5.1,4.5,2.2,5.4,5.9,4.5,5,5,,2,,6,6,4.6,4.1,,6.2,,4.2,4.8,6
+Kofi Uribe,Statistical Programming,speedrunner,standard,r sas shiny tools async,none,10,finished,48,3.8,6.1,5.9,2.9,6.0,5.4,2.5,6,7,7,5,,7,3,3.7,4.9,5.9,3.6,,5,0.5,1.6
+Lena Bakker,Quantitative Analytics,calibrated,standard,r sas shiny tools async,none,4,finished,40,6.1,4.7,5.4,3.3,3.7,4.9,6.0,6,5,,4,,5,5,6.3,4.1,,3,,3.9,8.6,7.5
+Mateo Iyer,Shiny Apps,calibrated,standard,r sas shiny software tools async,reload,10,finished,48,5.9,4.1,10.0,9.7,8.0,5.9,7.1,6,6,,10,9,7,7,4.7,4,,6.7,8.7,5.1,5.8,5.9
+Nadia Park,Data Engineering,honest,standard,r sas git shiny software tools async,none,9,finished,56,3.3,1.3,6.9,3.9,6.8,0.7,4.3,3,2,6,4,9,1,5,3.1,0.6,6.3,3.4,6.4,1.1,5.1,2.2
+Omar Young,Data Governance,overconfident,quick,r sas git shiny software tools async,none,4,finished,35,3.5,8.2,4.1,2.0,8.0,7.3,4.5,7,10,7,6,10,10,7,3.1,5.8,6.7,2,5.4,5.4,4.5,5.4
+Priya Fischer,Data Science,speedrunner,standard,r sas shiny software tools async,reload,9,finished,48,7.4,8.1,7.5,6.4,6.4,5.5,5.3,10,10,,8,8,9,8,8.9,8.1,,4.1,4.1,3.5,7.3,4.5
+Quentin Moreau,Platform & DevOps,honest,standard,r sas git shiny software tools async,none,8,finished,56,4.1,2.0,7.5,4.9,8.1,4.6,2.7,3,3,8,4,8,5,4,4.2,1.4,6.9,3,4.8,4.5,3.4,4.3
+Rosa Tanaka,Graduate Programme,honest,quick,r sas shiny software tools async,none,14,finished,30,3.5,2.4,4.1,2.1,4.0,3.7,2.8,4,4,,5,7,6,5,3.6,1.2,,2.1,3.7,3.6,4.4,2.9
+Sven Abe,Remote Delivery Hub,overconfident,deep,r sas git shiny software tools async,abandon,8,abandoned,8,3.1,1.5,0.7,3.6,1.1,0.3,6.6,6,5,3,6,4,4,10,,,,,,,,
+Tara Hoffmann,QC & Validation,calibrated,standard,r sas git shiny software tools async,switch_stale,11,finished,56,5.2,5.6,5.9,5.1,4.8,6.2,4.6,5,6,8,5,5,6,6,6,5,5.4,5.1,6,5.3,4.1,5.2
+Umar Olsen,Statistical Programming,overconfident,standard,r sas git shiny software tools async,abandon,5,abandoned,5,7.5,9.1,5.5,4.6,5.8,8.1,6.7,10,10,9,8,10,10,10,,,,,,,,
+Vera Walsh,Quantitative Analytics,calibrated,standard,r sas software tools async,none,6,finished,40,6.5,7.5,2.9,1.4,3.1,3.8,7.4,6,9,,,3,5,8,7.5,4.9,,,3.6,4.9,8.4,7.4
+Wei Eriksen,Shiny Apps,overconfident,standard,r sas git shiny software tools async,blip,10,finished,56,6.6,1.2,7.1,5.8,4.4,4.7,3.6,10,5,10,8,8,8,6,6.8,1.7,6.9,4.5,3.5,2.8,4.6,5
+Ximena Lindqvist,Data Engineering,underconfident,quick,r git shiny async,none,12,finished,20,6.3,6.0,7.1,6.3,8.3,5.9,4.6,4,,6,5,,,3,7.5,,7.3,6.2,,,3.7,5.7
+Yusuf Schmidt,Data Governance,overconfident,standard,r sas git shiny software tools async,none,13,finished,56,8.3,4.8,4.6,4.2,5.7,7.5,7.0,10,8,7,7,9,10,10,5.8,5,5.7,3.7,5.8,7.5,5.9,6.3
+Zoe Zimmermann,Data Science,speedrunner,standard,r git tools async,none,9,finished,32,10.0,2.8,7.8,7.5,6.0,4.3,5.2,10,,10,,,6,8,6.3,,1.5,,,4.5,3.8,3.5
+Aiko Garcia,Platform & DevOps,speedrunner,standard,r sas git shiny software tools async,none,10,finished,56,2.2,4.2,8.9,7.7,8.1,7.9,5.6,4,5,10,10,10,10,7,1.3,2.2,6.6,4.2,7.2,4.9,1.7,4.5
+Bruno Novak,Graduate Programme,calibrated,quick,r sas shiny software tools async,none,11,finished,30,1.8,3.3,1.0,0.9,1.8,1.6,3.9,3,6,,4,2,5,5,4.6,6.8,,1.2,1.8,2,6.4,3.2
+Carmen Vogel,Remote Delivery Hub,overconfident,standard,r sas git shiny software tools async,reload,9,finished,56,2.7,2.5,3.9,2.9,3.7,3.9,5.1,6,5,6,5,6,8,8,2.2,3.5,2.5,4.2,3.7,4.1,3.4,1.8
+Dmitri Dubois,QC & Validation,honest,standard,r sas git shiny software tools async,none,4,finished,56,4.8,5.5,5.8,2.8,6.1,5.3,2.5,4,6,7,2,6,5,1,4.3,5.5,8.7,0.9,8.2,3.7,2.6,3.1
+Esther Kowalski,Statistical Programming,overconfident,quick,r sas git shiny software tools async,blip,14,finished,35,6.2,5.8,6.4,4.6,5.4,4.2,2.8,9,8,9,7,9,7,7,3.5,2.2,6.1,3.9,6.1,5.2,1.3,3.8
+Felipe Rossi,Quantitative Analytics,calibrated,standard,r git shiny async,none,7,finished,40,6.0,7.0,2.1,2.3,4.5,5.0,6.3,6,9,2,2,,,8,5.9,5.7,3.3,4,,,6.7,5.6
+Greta Yilmaz,Shiny Apps,underconfident,standard,r git tools async,switch,11,finished,32,8.9,2.9,5.9,6.3,7.2,4.7,5.1,8,,5,,,3,4,9.3,,7.7,,,5.8,3.9,6.6
+Hugo Ferreira,Data Engineering,overconfident,standard,r sas git shiny software async,reload,8,finished,48,4.0,2.6,8.1,2.3,6.6,4.1,6.5,8,6,10,5,10,,10,2.1,1.5,4.8,2.3,8.7,,9.2,4.2
+Isabel Mensah,Data Governance,overconfident,standard,r sas git shiny software async,none,11,finished,48,4.4,6.8,4.7,3.3,5.5,7.5,4.0,6,9,7,6,7,,7,3.7,5.5,3.9,3.4,5.6,,3.8,3.8
+Jonas Ueda,Data Science,underconfident,standard,r git tools async,none,4,finished,32,5.3,4.3,5.4,5.5,2.8,5.9,3.2,4,,5,,,5,3,5.5,,5.1,,,5.1,4.9,4.1
+Keiko Castillo,Platform & DevOps,speedrunner,standard,r sas shiny software tools async,none,6,finished,56,5.3,4.1,7.1,5.0,9.8,7.1,4.0,6,7,9,7,10,9,6,3.3,3.8,6,3.9,7.9,3.8,1.1,4.4
+Luis Jensen,Graduate Programme,honest,standard,r git shiny software async,none,9,finished,40,0.3,0.6,0.2,0.8,0.0,1.3,1.5,3,,2,4,3,,4,3.2,,0.9,1.5,0.9,,0.9,1.2
+Maya Quinn,Remote Delivery Hub,honest,standard,r sas git shiny software tools async,none,9,finished,56,4.7,5.1,4.6,4.2,5.2,2.3,6.8,5,6,4,4,5,2,7,3.3,5.1,3.3,2.4,3.2,0.8,6,4.1
+Nils Xu,QC & Validation,underconfident,standard,r sas shiny software tools async,none,5,finished,48,4.2,5.3,3.3,1.6,7.4,5.2,3.9,1,2,,0,6,2,3,3.3,8.5,,2,5.8,6.1,5.6,4.2
+Olga Evans,Statistical Programming,speedrunner,quick,r sas git shiny software tools async,none,5,finished,35,5.3,6.8,4.1,2.8,3.3,5.0,5.5,6,8,4,3,4,6,7,3.1,6.9,3.5,2.9,4.3,2.2,4.7,4.8
+Pedro Lopez,Quantitative Analytics,calibrated,standard,r sas git shiny software tools async,none,10,finished,56,5.7,7.6,5.1,4.3,3.4,7.1,6.2,7,8,5,5,3,10,7,8.7,5.4,5.1,3.9,2.7,7.8,7.3,3.4
+Rahul Torres,Shiny Apps,underconfident,standard,r sas git shiny software tools async,none,9,finished,56,5.8,3.5,4.6,6.4,7.6,3.2,5.3,4,3,4,5,6,2,3,7.1,2,4.8,6.3,5,4.2,4.4,4.4
+Sofia Brennan,Data Engineering,underconfident,standard,r sas git shiny software async,none,12,finished,48,5.6,4.8,8.4,3.8,8.7,4.7,5.4,5,3,6,3,8,,4,5.8,3,9,4,6.9,,5.5,6.6
+Tomas Ivanova,Data Governance,honest,standard,r sas git shiny software tools async,switch,14,finished,56,3.2,9.0,3.6,3.5,5.7,9.2,5.8,4,8,4,2,6,7,6,4.7,8.1,4.7,3.4,5.8,7.9,5.6,5.6
+Ulla Petrov,Data Science,overconfident,standard,r sas git shiny software tools async,none,4,finished,56,5.2,1.9,4.4,5.0,4.1,2.9,3.9,10,5,8,8,7,6,8,5.2,3.6,5.8,5.9,3.1,1.2,1.8,3.5
+Viktor Wagner,Platform & DevOps,calibrated,standard,r sas git shiny software tools async,none,4,finished,56,5.2,3.2,9.0,6.7,8.3,10.0,10.0,6,5,9,7,8,9,10,5.8,1.7,8.1,8.3,7.3,9.1,9.3,8.1
+Wanjiru Duarte,Graduate Programme,overconfident,standard,r sas git shiny software tools async,none,10,finished,56,4.0,2.8,2.9,1.3,2.7,1.0,3.0,8,7,7,5,8,6,8,4.8,2.3,2.2,1.4,2,0.8,3.7,3.5
+Xavier Kim,Remote Delivery Hub,underconfident,standard,r sas git shiny software tools async,none,10,finished,56,4.8,4.0,4.1,4.4,4.3,4.2,8.1,2,1,4,3,3,2,7,5.6,3.3,5.2,3.7,3.7,1.9,9.1,3.1
+Yara Santos,QC & Validation,overconfident,standard,r git shiny async,switch,4,finished,32,6.1,8.2,5.3,4.7,7.1,6.2,7.6,8,,7,8,,,9,4.6,,5,5.4,,,4.4,5.2

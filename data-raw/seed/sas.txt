@@ -453,7 +453,7 @@ NOTE: Variable AESTDT is uninitialized.
 - The variable exists, but every one of its values is missing in the input data set
 - The variable has not been given a format or a label anywhere in the DATA step yet
 - The variable has not been sorted, so it cannot be used in a BY statement or a merge
-E: An uninitialized variable is created with missing values, and the step runs on. Many shops treat this note as a failure in a clean-log check.
+E: An uninitialized variable is created with missing values, and the step runs on. Automated log scanners typically flag this note as an error.
 
 === E+ single
 Q: A SAS log has 12 ERROR messages. Where should you start?
@@ -708,7 +708,7 @@ run;
 - The SET statement read only the first observation of ADSL, because of the missing semicolon
 - SAS added the missing semicolon itself, but it could not find AGE in the ADSL data set
 - The IFC function returned one row for each age group, which created three data sets
-E: `data adsl2 set adsl;` is one DATA statement that names three output data sets, and there is no SET statement, so the step runs once with no input. A clean-log check that treats "uninitialized" as a failure catches this at once.
+E: `data adsl2 set adsl;` is one DATA statement that names three output data sets, and there is no SET statement, so the step runs once with no input. Automated log scanners that flag "uninitialized" notes catch this at once.
 
 === M+ single
 G: ps:ambiguity
