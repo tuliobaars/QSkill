@@ -411,12 +411,12 @@ adsl <- haven::read_sas("//server/study123/adam/adsl.sas7bdat")
 E: Replace it with a few rows of made-up data that show the same problem. The helper should not need any access to run it.
 
 === M single
-Q: Your problem involves patient-level clinical data. How do you build a reprex?
+Q: Your problem involves patient-level study data. How do you build a reprex?
 * Use synthetic or public test data (such as pharmaverseadam) with the same structure
 - Share a few real subjects' records, since a small extract is not a privacy concern for anyone
 - Replace the USUBJID values with random numbers, but keep all the other variables
 - Describe the data in words instead of sharing any data or code with the helper
-E: Pseudonymised data are still personal data. Packages such as pharmaversesdtm and pharmaverseadam provide realistic CDISC test datasets.
+E: Pseudonymised data are still personal data. Packages such as pharmaversesdtm and pharmaverseadam provide realistic standardized test datasets.
 
 === M single
 Q: While you cut your problem down to a reprex, the error disappears. What does that tell you?

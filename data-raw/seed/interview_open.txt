@@ -63,10 +63,10 @@ A: Read the specification into metacore; derive variables with admiral (merges, 
 Q: A colleague wants to use a new open-source package in a validated environment. What process would you follow?
 A: Risk assessment (riskmetric and the R Validation Hub approach: maintenance, testing, documentation, adoption), intended-use justification, version pinning, installation qualification in the controlled environment, additional tests where risk is higher, documentation and approval, and re-assessment on upgrade.
 
-@topic CDISC Standards
+@topic Data Standards
 
 === E open
-Q: Explain the flow from collected data to analysis results in CDISC terms.
+Q: Explain the flow from collected data to analysis results in standardized terms.
 A: Raw or EDC data is mapped to SDTM (standard tabulation), ADaM datasets (ADSL, BDS, OCCDS) are derived from SDTM with traceability, TLFs are produced from ADaM, and define.xml plus reviewer guides document the metadata.
 
 === M open

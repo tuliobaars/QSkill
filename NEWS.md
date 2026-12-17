@@ -1,3 +1,7 @@
+# quantskill (unreleased)
+
+* Clinical and regulatory areas removed from this public release (7 skill areas, 470 auto-scored questions, 964 interview questions).
+
 # quantskill 2.3.0
 
 ## Scores on a 0–10 scale
@@ -21,13 +25,11 @@
 ## Problem solving in every area
 
 * **Multi-step scenarios**: a new item type that unfolds over two to four locked decisions (some with partial credit),
-  scored as the mean of its steps, with a step-by-step review in the feedback and the PDF. 37 scenarios (107 steps),
-  three or four per area: a branch 14 commits behind `devel` with an `renv.lock` conflict during the rebase, divergent
-  branches on `git pull`, a join warning, R vs SAS rounding, SAS missing values in `WHERE`, a Connect start-up failure
-  and rollback, a CI time-zone failure and an R CMD check codoc mismatch, an outdated README build command, a Quarto
-  render that only works in the IDE, XPT name limits, protocol vs SAP populations, IWRS stratification errors,
-  confirmed vs unconfirmed ORR, NCA lambda z and AUC-method QC differences, expedited reporting clocks, a CAPA after a
-  submitted CSR error, and async help requests.
+  scored as the mean of its steps, with a step-by-step review in the feedback and the PDF. Scenarios across every area:
+  a branch 14 commits behind `devel` with an `renv.lock` conflict during the rebase, divergent branches on `git pull`,
+  a join warning, R vs SAS rounding, SAS missing values in `WHERE`, a Connect start-up failure and rollback, a CI
+  time-zone failure and an R CMD check codoc mismatch, an outdated README build command, a Quarto render that only
+  works in the IDE, async help requests, and details of removed areas omitted.
 * Items can be tagged with a **problem-solving facet** (`ps:errors`, `ps:ambiguity`, `ps:recovery`,
   `ps:troubleshooting`, in the new `tags` column). 128 items (including the scenarios) are tagged, in every area. The
   adaptive test prefers a scenario half-way through each area and makes sure each area has a problem-solving item;
@@ -37,13 +39,12 @@
 
 ## Question bank
 
-* **771 auto-scored** (was 607) and **1,052 interview** questions (was 1,034).
+* Expanded the auto-scored and interview question bank (now 7 areas, 470 auto-scored and 964 interview questions; details of removed areas omitted).
 * Software Engineering: **Pipelines & Orchestration** (Snakemake, {targets}, Make, Nextflow, orchestrators) and
   **CI/CD** (GitHub Actions, R CMD check, matrices, caches, secrets, artifacts, pinned actions, deployment).
-* Git internals and recovery (Pro Git); Shiny UI, HTML dependencies and input bindings (Granjon); survival trial
-  design (Wu), biomarkers and surrogate endpoints (Rabbee) and trial methodology (Cook) in Clinical Trials; Quarto,
-  containers and more pharmaverse packages in Internal Tools & Platform; error messages and ambiguous or outdated
-  instructions in every area. See `dev/literature/README.md`.
+* Git internals and recovery (Pro Git); Shiny UI, HTML dependencies and input bindings (Granjon); Quarto,
+  containers and platform tooling in Internal Tools & Platform; error messages and ambiguous or outdated
+  instructions in every area (details of removed areas omitted). See `dev/literature/README.md`.
 * Workbook: new types `scenario` and `step` and a `tags` column (Python and R builds, dropdowns, README sheet). Seed
   format: `=== <rating> scenario`, `--- step` blocks, `G: ps:<facet>` lines; `categories.TAGGED_ITEMS` tags existing items.
 * The audit counts scenario steps in the option-length check, and the new items were balanced so that "pick the
@@ -60,28 +61,27 @@
   thinned replay log (`_replay.jsonl`) so that the R replay stays fast.
 * Tests: R/JS parity for scenario grading and the 0–10 scale, scenario build and validation tests, server grading of
   scenarios and problem-solving re-scoring, 0–5 interviews, upgraded legacy results; the browser test plays scenarios
-  step by step; the cohort simulation covers all twelve areas.
+  step by step; the cohort simulation covers all active areas.
 * Demo results, the simulated cohort, screenshots and videos regenerated.
 
 # quantskill 2.2.0
 
-* **Six new skill areas**, grouped on the landing and set-up pages as *Programming & Engineering*,
-  *Clinical & Regulatory* and *Collaboration*:
-  SAS Programming, CDISC Standards, Clinical Trials, Trial Phases I–IV, PK/PD and ICH Guidelines.
-  Each has 44–58 auto-scored questions across 5–8 topics, interview questions with expected responses
+* **New skill areas**, grouped on the landing and set-up pages as *Programming & Engineering* and *Collaboration*:
+  SAS Programming (details of removed areas omitted).
+  Each has auto-scored questions across multiple topics, interview questions with expected responses
   (every topic supports full Easy + Moderate + Advanced interview blocks), self-rating level descriptions,
   an icon and a badge.
 * **Async Collaboration expanded** with troubleshooting and self-unblocking, help requests and reprex, error mapping
   and triage, and async-first escalation (42 new auto-scored and 13 new interview questions; 73 and 21 in total).
-* The question bank grows from 275 to **607 auto-scored** and from 923 to **1,034 interview** questions.
+* Expanded question bank (details of removed areas omitted).
   Two original interview questions that had no expected response (G1S1077, G1S1401) now have one, so the bank
   validates without warnings.
 * The Async Collaboration self-rating levels and tagline were reworded to cover troubleshooting and help requests,
-  and the Internal Tools & Platform tagline no longer mentions CDISC.
+  and the Internal Tools & Platform tagline was updated (details of removed areas omitted).
 * **Nine-point difficulty ratings** (`E-` … `A+`): a new `difficulty_rating` column in the workbook sets `irt_b`
   (tier ± 0.4 logits) unless a calibrated `irt_b` is given; the build checks that the rating matches the tier.
   New `difficulty_guide` sheet. Mirrored in `qs_build_bank()` (R) and `data-raw/build.py`.
-* The CDISC items of *Internal Tools & Platform* moved to *CDISC Standards* (ids unchanged). Results recorded before
+* Category reorganisation applied (details of removed areas omitted). Results recorded before
   the update keep their original category.
 * Categories have an optional `group` column (passed to the app; used for quick selection and grouping).
 * Front-end: icons for the new areas, denser hero orbit, grouped bento, group quick-select and "Clear" on the
@@ -91,7 +91,7 @@
   `data-raw/audit_bank.py` (coverage, rating spread, longest/shortest-option cues, PDF-safe characters) and a shared
   `data-raw/bank_workbook.py`. `seed_bank.py` gains `--source` and `--out`.
 * Version strings aligned (the front-end reported 2.0.0).
-* Development suite: tests cover the twelve areas, rating validation and group quick-select; `run_all.sh`
+* Development suite: tests cover all active areas, rating validation and group quick-select; `run_all.sh`
   regenerates the R server's bank payload before the Shiny-mode trial (it used to reuse a stale file); the interview
   e2e test waits for the app instead of fixed sleeps; the engine simulation includes a nine-point rated pool.
 

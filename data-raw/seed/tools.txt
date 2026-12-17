@@ -64,17 +64,17 @@ E: Each R process is single-threaded, so capacity scales with processes and conn
 
 === E single
 Q: What is the pharmaverse?
-* A curated collection of open-source R packages for clinical reporting
-- A commercial add-on that lets SAS call R for clinical reporting
-- A database of CDISC standards maintained by the CDISC organisation
-- A single R package that covers every clinical programming task
+* A curated collection of open-source R packages for statistical reporting
+- A commercial add-on that lets SAS call R for statistical reporting
+- A database of data standards maintained by the standardized organisation
+- A single R package that covers every statistical programming task
 E: Pharma companies develop the packages together to cover the path from raw data to submission outputs.
 
 === M single
 Q: What is `{admiral}` primarily used for?
 * Deriving ADaM datasets with modular, tested derivation functions
 - Mapping raw EDC data into SDTM domains using reusable algorithms
-- Producing tables, listings and figures for clinical study reports
+- Producing tables, listings and figures for formatted summary reports
 - Writing define.xml and reviewer guides from dataset metadata
 E: admiral (ADaM in R Asset Library) provides derivations such as `derive_vars_merged()` and `derive_param_computed()`.
 
@@ -95,7 +95,7 @@ Q: What is the role of `{metacore}`?
 E: Specification-driven programming with metacore, metatools and xportr keeps datasets aligned with their metadata.
 
 === M single
-Q: Which packages are used to create clinical tables (TLFs) in R?
+Q: Which packages are used to create summary tables (TLFs) in R?
 * rtables/tern, Tplyr and gtsummary
 - admiral, metatools, metacore and xportr
 - haven, readxl and readr
@@ -118,13 +118,13 @@ Q: What does `{logrx}` provide?
 - Login and user management for Shiny apps that are deployed in regulated settings
 E: Logs support auditability in regulated environments.
 
-@topic CDISC Standards
+@topic Data Standards
 
 === E single
 Q: What is the difference between SDTM and ADaM?
 * SDTM tabulates collected data; ADaM holds analysis-ready data derived from it
 - ADaM holds the collected data; SDTM holds the analysis-ready derived data
-- They are two names for the same CDISC standard, used in different regions of the world
+- They are two names for the same data standard, used in different regions of the world
 - SDTM is used only for safety data, and ADaM only for efficacy data
 E: SDTM is what was collected, in a standard shape. ADaM is what the analysis needs, with traceability back to SDTM.
 
@@ -155,7 +155,7 @@ E: PCHG is the percentage change: (AVAL − BASE) / BASE × 100.
 === M single
 Q: What is define.xml?
 * Machine-readable metadata describing submitted datasets and variables
-- A CDISC-compliant dataset containing the trial's design information
+- A standards-compliant dataset containing the trial's design information
 - An XML export of the SAS log produced when the datasets were created
 - The study protocol, converted to XML for electronic submission
 E: Reviewers use define.xml to understand and navigate the submission data.
@@ -181,7 +181,7 @@ E: Validation covers the environment (versions, installation, qualification), no
 === A single
 Q: What is `{riskmetric}` used for?
 * Computing metrics that inform an R package risk assessment
-- Calculating relative risks and odds ratios in clinical trials
+- Calculating relative risks and odds ratios in controlled studies
 - Scanning code for security vulnerabilities before deployment
 - Measuring the response times of deployed Shiny apps
 E: The R Validation Hub created riskmetric to support evidence-based package selection.
@@ -204,7 +204,7 @@ Q: In admiral, how would you add the first exposure datetime from EX to ADSL?
 - `xportr_order()` on ADSL, which sorts the exposure records and keeps the first one
 E: admiral's merge helpers make the selection rule (filter, order, first/last) explicit and reviewable, mirroring the specification.
 
-@topic CDISC Standards
+@topic Data Standards
 
 === A single
 Q: Which ADaM variables trace an analysis record back to its SDTM source record?
@@ -329,11 +329,11 @@ E: When two instructions conflict, check which is newer and who owns the decisio
 
 === M single
 Q: What is `{teal}` used for?
-* Building modular Shiny apps to explore clinical trial data, such as CDISC data sets
+* Building modular Shiny apps to explore structured study data, such as standardized data sets
 - Converting SAS programs into R code that uses the pharmaverse packages
 - Writing SAS transport files with the variable lengths and labels taken from a specification
 - Scheduling batch jobs that rerun the study outputs on a shared server
-E: teal provides data filtering, reproducible code display and ready-made analysis modules (many from `{teal.modules.clinical}`) on top of Shiny.
+E: teal provides data filtering, reproducible code display and ready-made analysis modules (many from `{teal} extension modules`) on top of Shiny.
 
 === M single
 Q: How is a table built with `{rtables}`?

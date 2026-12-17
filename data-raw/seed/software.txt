@@ -126,7 +126,7 @@ Q: What does 90% test coverage tell you?
 E: Coverage shows what is untested, but it does not prove correctness.
 
 === M single
-Q: What is independent double programming in clinical QC?
+Q: What is independent double programming in independent QC?
 * A second programmer implements the spec independently; outputs are compared
 - Two programmers share one keyboard and write the same program together in real time
 - The same programmer runs the same code twice and compares the logs
@@ -477,7 +477,7 @@ E: An ambiguous graph is a design problem. Resolving it explicitly keeps the pip
 Q: What does an orchestrator (for example Airflow, Nextflow or a Snakemake executor on a cluster) add compared with a list of cron jobs?
 * Dependency-aware scheduling, retries, monitoring, parallelism and resuming after failure
 - Faster R and SAS code, because the orchestrator compiles each of the scripts before running it
-- Automatic validation of every output against the study specification and the SAP
+- Automatic validation of every output against the study specification and the specification
 - A graphical editor that replaces the scripts with drag-and-drop blocks
 E: Cron only knows times. An orchestrator knows that the ADaM step must wait for SDTM, what failed, and how to rerun only what is needed.
 
@@ -619,7 +619,7 @@ A: Inventory jobs and their real dependencies; choose a tool that fits (Snakemak
 @topic CI/CD, Environments & Automation
 
 === E open
-Q: What would you put in a first CI workflow for an R package used in clinical reporting?
+Q: What would you put in a first CI workflow for an R package used in statistical reporting?
 A: Trigger on pull requests and pushes to main; set up R and the pinned package library (renv, cached by lockfile hash); run tests, R CMD check and a lint or style check; upload logs and rendered documentation as artifacts; make the checks required before merging (branch protection). Keep secrets out of the workflow file and make failures visible to the team.
 
 === M open

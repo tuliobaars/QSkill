@@ -119,7 +119,7 @@ Q: What do you do first?
 E: A written question with concrete cases and options can be answered by anyone with authority, now or later. Excluding subjects changes the analysis population without approval.
 --- step
 Q: No answer arrives before the dry run. How do you proceed?
-[1] Apply the SAP or team convention as a documented, parameterised assumption
+[1] Apply the specification or team convention as a documented, parameterised assumption
 [0.5] Run the dry run twice, once with each rule, and send both sets of outputs to the study team
 [0.25] Leave the baseline missing for the eight subjects until an answer comes
 [0] Hold the dry run for the whole study until the statistician is back
@@ -168,7 +168,7 @@ E: A clean rerun from scratch avoids stale WORK data sets. Comparing counts and 
 
 === A- scenario
 G: ps:ambiguity
-Q: You call the team's standard macro `%tlf_freq` exactly as its header documentation describes. The call fails:
+Q: You invoke the team's standard macro `%tlf_freq` exactly as its header documentation describes. The invocation fails:
 ```log
 ERROR: The keyword parameter POP was not defined with the macro.
 ```
@@ -531,7 +531,7 @@ Q: How do you fix it?
 [0.5] Add 0.0001 to every value before `round()`, which makes .5 round up in this table
 [0.25] Ask production to change their SAS program so that it rounds half to even like R
 [0] Accept the difference, since the two values are only one percentage point apart
-E: Output must follow the agreed convention (usually SAS-style half away from zero in clinical reporting). A tested helper used everywhere fixes all tables; adding a small constant is fragile and can break other values.
+E: Output must follow the agreed convention (usually SAS-style half away from zero in statistical reporting). A tested helper used everywhere fixes all tables; adding a small constant is fragile and can break other values.
 
 %category sas
 %prefix SAS-SC

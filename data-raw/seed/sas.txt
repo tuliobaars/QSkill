@@ -155,7 +155,7 @@ Q: What happens when you MERGE two data sets without a BY statement?
 - SAS stops with an error, because the MERGE statement always needs a BY statement
 - SAS matches the records on all the variables that the two data sets have in common
 - Only the records of the first data set are kept, unchanged
-E: A one-to-one positional merge runs silently and is almost always a bug in clinical data work. Always merge with BY on the key variables.
+E: A one-to-one positional merge runs silently and is almost always a bug in study data work. Always merge with BY on the key variables.
 
 === M single
 Q: The log shows this note after a merge. What does it mean?
@@ -358,7 +358,7 @@ Q: In PROC FREQ, how are missing values of the TABLES variable handled by defaul
 - They are counted as a separate level and included in all of the percentages
 - They are replaced with the most frequent level of the variable
 - The procedure stops with an error until the missing values are removed
-E: Add the MISSING option to treat missing as a level. Clinical tables often need a row for "Missing".
+E: Add the MISSING option to treat missing as a level. Summary tables often need a row for "Missing".
 
 === M single
 Q: You need PROC MEANS statistics for each treatment arm, and the data are not sorted. What should you use?
@@ -475,7 +475,7 @@ NOTE: Numeric values have been converted to character values at the places given
 E: Implicit conversions use a default format (BEST12.), which can add leading blanks or lose precision. Convert explicitly with PUT or INPUT.
 
 === M single
-Q: Why do many clinical programming teams require a "clean log" (no ERROR, WARNING or certain NOTEs) before output is delivered?
+Q: Why do many statistical programming teams require a "clean log" (no ERROR, WARNING or certain NOTEs) before output is delivered?
 * Notes such as uninitialized variables or repeated BY values often reveal silent data errors
 - Regulators ask for the SAS logs of every program in the submission data package
 - SAS stops writing output data sets as soon as a log contains any WARNING
@@ -493,7 +493,7 @@ NOTE: Invalid data for AVAL in line 1204 1-4.
 - AVAL was given a character constant in an assignment statement further down
 E: SAS sets AVAL to missing, sets `_ERROR_` to 1 and dumps the raw line to the log. Lab results such as "<0.5" or "NEG" need explicit rules before they become numeric.
 
-@topic Clinical SAS & SAS-to-R
+@topic Production SAS & SAS-to-R
 
 === E single
 Q: Which file format does FDA expect for submitted SDTM and ADaM data sets?
@@ -533,7 +533,7 @@ Q: A dataset-level QC shows that R and SAS derive different rounded values of x.
 - R stores numbers as 32-bit floats, while SAS stores all numbers as 64-bit doubles
 - SAS always truncates the decimals unless a format is applied to the variable first
 - R's `round()` removes trailing zeros, which changes the stored value itself
-E: Clinical outputs usually expect "round half away from zero". In R, use a helper such as `janitor::round_half_up()` or a custom function, and document the choice.
+E: Statistical outputs usually expect "round half away from zero". In R, use a helper such as `janitor::round_half_up()` or a custom function, and document the choice.
 
 === A single
 Q: Which R tools read and write SAS data and transport files in a pharmaverse workflow?
@@ -614,7 +614,7 @@ A: Uninitialized variables, repeats of BY values in MERGE, numeric/character con
 Q: A long SAS program fails halfway with a cascade of errors. Describe how you find and fix the root cause.
 A: Start from the first ERROR or suspicious WARNING, not the last. Identify the failing step and what it needed (data set, variable, macro variable). Check whether an earlier step silently produced zero records or was not created. Re-run from the failing step with OBS= limits or a small extract, turn on MPRINT, MLOGIC and SYMBOLGEN for macro code, add PUTLOG or %PUT checkpoints, then fix, rerun the whole program from a clean session and confirm a clean log.
 
-@topic Clinical SAS & SAS-to-R
+@topic Production SAS & SAS-to-R
 
 === M open
 Q: What are the main differences you have to handle when moving a derivation from SAS to R?
@@ -641,7 +641,7 @@ Q: What is the difference between SET and MERGE in a DATA step?
 A: SET reads observations one after the other (stacking data sets vertically, or interleaving with BY); MERGE combines observations side by side, matching them by the BY variables (or by position without BY). A strong answer mentions IN= flags, the need for sorted data with BY, shared variables being overwritten by the data set read last, and the many-to-many note.
 
 === A open
-Q: When would you choose PROC SQL over a DATA step MERGE (or a hash object) to combine clinical data, and why?
+Q: When would you choose PROC SQL over a DATA step MERGE (or a hash object) to combine study data, and why?
 A: PROC SQL for many-to-many joins, joins on inequalities or ranges (for example date windows), joins of several tables without pre-sorting, and summary-then-join queries. DATA step MERGE for simple one-to-one or one-to-many joins by key with full control through IN= flags and BY-group logic. Hash objects for fast lookups of a small table into a large one without sorting. Discussion of performance, readability for reviewers, and handling of duplicates and missing keys.
 
 @topic Macro Language
@@ -662,7 +662,7 @@ A: Build a complete display data set first: derive counts and denominators, crea
 Q: How would you build an automated log check for a study's batch run, and what would it report?
 A: Scan every log after the batch (a SAS or R script) for ERROR, WARNING and an agreed list of NOTE patterns (uninitialized, repeats of BY values, conversion, invalid data, truncation, missing values generated, apparent symbolic reference); allow documented exceptions; report per program the counts, first occurrence with line numbers and a pass or fail status; store the report with the run; fail the pipeline or block delivery on unexplained issues.
 
-@topic Clinical SAS & SAS-to-R
+@topic Production SAS & SAS-to-R
 
 === E open
 Q: Why do submission data sets have to follow SAS transport version 5 limits, and what are the limits you check?

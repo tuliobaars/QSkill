@@ -38,7 +38,7 @@ for (let p = 0; p < N; p++) {
       } else score = rng() < p3 ? 1 : 0;
       const conf = p3 > 0.8 + bias * 0.1 ? 'high' : p3 > 0.55 - bias * 0.2 ? 'mid' : 'low';
       const rec = { itemId: it.id, cat: c.id, topic: it.topic, difficulty: it.difficulty, type: it.type, a: it.a, b: it.b, c: it.c,
-        score, correct: score === 1, partial: score > 0 && score < 1, confidence: conf, xp: E.xpFor(score, conf, it.difficulty, 0), timeMs: 20000 + rng() * 40000,
+        score, correct: score === 1, partial: score > 0 && score < 1, confidence: conf, xp: E.xpFor(score, conf, it.difficulty, 0), timeMs: Math.round(20000 + rng() * 40000),
         prompt: it.prompt, code: it.code, lang: it.lang, yourAnswer: score ? 'correct option' : 'other option', correctAnswer: '', explanation: it.explanation,
         ps: it.ps || '' };
       if (steps) rec.steps = steps;

@@ -442,7 +442,7 @@ Q: What is the difference between `coord_cartesian(ylim = c(0, 10))` and `scale_
 E: Scale limits turn out-of-range values into NA before statistical transformations. Coordinate limits only change the viewport.
 
 === M multi
-Q: Which practices improve the accessibility of a clinical figure? Select all that apply.
+Q: Which practices improve the accessibility of a statistical figure? Select all that apply.
 * Use a colour-blind-safe palette
 * Encode groups redundantly (shape or linetype as well as colour)
 * Use readable font sizes and sufficient contrast
