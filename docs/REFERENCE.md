@@ -150,6 +150,6 @@ Rscript data-raw/build.R                   # or python3 data-raw/build.py: valid
 
 - **Initial calibration**: Item difficulties start as expert ratings; recalibrate `irt_b` from `qs_responses()` after 30–50 examinees.
 - **Problem-solving sample size**: Typically draws 1–2 items per area—always read the 95% confidence interval alongside the point score.
-- **Regulatory currency**: ICH (e.g., E6(R3), E9(R1)) and CDISC items should be reviewed by SMEs as guidance evolves.
+- **Content currency**: Platform and tooling items should be reviewed by SMEs as packages and workflows evolve.
 - **Client-side modes**: HTML and Quarto exports embed answer keys in page source; use Shiny mode when assessment integrity matters.
 - **R installation check**: Verified via webR + Shiny stand-in and Chromium E2E; run `devtools::check()` and a live `run_app()` once on your target R environment before production deployment.

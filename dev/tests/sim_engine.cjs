@@ -5,7 +5,7 @@ const E = QS.engine;
 function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;}}
 const B = {Easy:-1.25, Moderate:0, Advanced:1.25};
 function mkPool(nE,nM,nA){const p=[];let k=0;[['Easy',nE],['Moderate',nM],['Advanced',nA]].forEach(([d,n])=>{for(let i=0;i<n;i++)p.push({id:'i'+(k++),difficulty:d,topic:'t'+(i%5),a:1.5,b:B[d],c:0.25});});return p;}
-// A pool that uses the nine-point difficulty_rating (tier +/- 0.4 logits), e.g. the CDISC distribution of v2.2.
+// A pool that uses the nine-point difficulty_rating (tier +/- 0.4 logits).
 const RB = {'E-':-1.65,'E':-1.25,'E+':-0.85,'M-':-0.4,'M':0,'M+':0.4,'A-':0.85,'A':1.25,'A+':1.65};
 const TIER = {E:'Easy', M:'Moderate', A:'Advanced'};
 function mkRated(counts){const p=[];let k=0;Object.entries(counts).forEach(([r,n])=>{for(let i=0;i<n;i++)p.push({id:'r'+(k++),difficulty:TIER[r[0]],topic:'t'+(k%5),a:1.5,b:RB[r],c:0.25});});return p;}
@@ -18,7 +18,7 @@ function run(trueTheta, pool, n, rng){
 }
 const rng = mulberry32(42);
 for (const [name,pool] of [['R (21/46/21)',mkPool(21,46,21)],['Async (5/15/11)',mkPool(5,15,11)],
-    ['Rated 9-point (CDISC-like, 52 items)',mkRated({'E-':2,'E':8,'E+':3,'M-':3,'M':18,'M+':6,'A-':5,'A':6,'A+':1})]]) {
+    ['Rated 9-point (52 items)',mkRated({'E-':2,'E':8,'E+':3,'M-':3,'M':18,'M+':6,'A-':5,'A':6,'A+':1})]]) {
   console.log('\n== pool', name);
   for (const n of [5,8,12]) {
     let rows=[]; let hit=0, within1=0, N=0, abs10=0;

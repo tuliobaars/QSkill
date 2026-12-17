@@ -24,7 +24,7 @@ URL = (ROOT / "inst" / "html" / "quantskill.html").as_uri()
 FIG = ROOT / "man" / "figures"
 DOCS = ROOT / "docs" / "screenshots"
 TMP = Path(tempfile.mkdtemp(prefix="qs-screens-"))
-AREAS = ("R Prog", "SAS", "Git", "CDISC", "Clinical Trials", "Async")
+AREAS = ("R Prog", "SAS", "Git", "Shiny", "Software", "Async")
 STILL = ".qs-reveal{opacity:1!important;transform:none!important} canvas.qs-confetti{display:none!important}"
 
 
@@ -74,7 +74,7 @@ def assessment(p):
     pg.goto(URL + "#/assess"); pg.wait_for_timeout(1000)
     pg.add_style_tag(content="html{scroll-behavior:auto!important}")
     pg.fill('input[placeholder="Your name"]', "Alex Morgan")
-    pg.fill('input[placeholder="Team (optional)"]', "Clinical Programming")
+    pg.fill('input[placeholder="Team (optional)"]', "Data Engineering")
     for el in pg.query_selector_all(".qs-pick"):
         want = any(a.lower() in el.inner_text().lower() for a in AREAS)
         if (el.get_attribute("aria-pressed") == "true") != want:

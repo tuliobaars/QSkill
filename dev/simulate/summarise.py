@@ -19,7 +19,7 @@ inside = sum(1 for r in res if None not in (f(r["ci_low"]), f(r["ci_high"]))
 ps = {r["name"]: f(r["problem_solving"]) for r in res if f(r["problem_solving"]) is not None}
 n_resp = sum(1 for _ in open(OUT / "admin-exports" / "responses.csv", encoding="utf-8")) - 1
 n_scn = sum(1 for r in csv.DictReader(open(OUT / "admin-exports" / "responses.csv", encoding="utf-8")) if r["type"] == "scenario")
-lines = ["# Simulated cohort: 50 people, 10 teams, 12 skill areas", "",
+lines = ["# Simulated cohort: 50 people, 10 teams, 7 skill areas", "",
          "Synthetic people (names are invented) who took the assessment **in Shiny mode**: the real front-end in Chromium, "
          "and every message replayed through the real R server code (`qs_handle()`), so `server-results/` is exactly what "
          "the app writes on a server. All scores are on the 0-10 scale (levels are two-point bands: Novice 0-2, "

@@ -10,7 +10,7 @@ const bank = new Q.Bank(bundle);
 const N = +(process.argv[2] || 12), out = process.argv[3] || path.join(__dirname, '..', '..', 'examples', 'demo-results');
 const rng = U.mulberry32(20260101);
 const gauss = () => { let u = 0, v = 0; while (!u) u = rng(); while (!v) v = rng(); return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v); };
-const teams = ['Biostatistics', 'Statistical Programming', 'Data Science'];
+const teams = ['Quantitative Analytics', 'Statistical Programming', 'Data Science'];
 fs.mkdirSync(out, { recursive: true });
 for (let p = 0; p < N; p++) {
   const general = gauss() * 0.7, bias = 0.4 + rng() * 1.2 - (general > 0.6 ? 0.5 : 0); // less skilled -> more inflated

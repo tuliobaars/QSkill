@@ -16,7 +16,7 @@ bash dev/tests/run_all.sh                     # full suite (about 20 minutes)
 | `tests/sim_engine.cjs` | Monte-Carlo check of the adaptive engine (level hit rates and mean error on the 0–10 scale). |
 | `tests/simulate_team.cjs` | Writes the synthetic results in `examples/demo-results/` (schema `quantskill/result@2`). |
 | `tests/test_parquet.py` | The parquet export is consistent (including scenarios and problem-solving tags) and readable by duckdb. |
-| `simulate/cohort.py` | 50 synthetic people (10 teams, all twelve areas) in Chromium against the real front-end in Shiny mode; records every message. `--trial` runs the five connection events only. |
+| `simulate/cohort.py` | 50 synthetic people (10 teams, all seven areas) in Chromium against the real front-end in Shiny mode; records every message. `--trial` runs the five connection events only. |
 | `simulate/replay.R` | Replays the recording through the real server (`qs_handle()`) and runs the admin tools. |
 | `simulate/team_reports.py`, `simulate/summarise.py` | Team PDFs through the Team page (admin flow) and the cohort README. |
 | `make_man.py` | Writes `man/*.Rd` (mirrors the roxygen comments; run `devtools::document()` if roxygen2 is available). |

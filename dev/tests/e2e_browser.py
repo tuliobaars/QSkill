@@ -68,14 +68,14 @@ def landing(p):
     b.close()
 
 
-def assessment(p, skill=0.75, cats=("R Prog", "SAS", "CDISC", "PK/PD", "Async"), length="quick"):
+def assessment(p, skill=0.75, cats=("R Prog", "SAS", "Git", "Shiny", "Async"), length="quick"):
     b, pg, errs = new_page(p)
     random.seed(11)
     pg.click("text=Start assessment >> nth=0"); pg.wait_for_timeout(700)
     if pg.query_selector(".qs-pick-presets"):
-        pg.click('.qs-preset:has-text("Clinical & Regulatory")'); pg.wait_for_timeout(200)
+        pg.click('.qs-preset:has-text("Programming & Engineering")'); pg.wait_for_timeout(200)
         on = [e.inner_text().split("\n")[0] for e in pg.query_selector_all('.qs-pick[aria-pressed="true"]')]
-        check("setup: group quick-select", len(on) == 5 and "CDISC Standards" in on and "R Programming" not in on, ", ".join(on))
+        check("setup: group quick-select", len(on) == 6 and "R Programming" in on and "Async Collaboration" not in on, ", ".join(on))
         pg.click('.qs-preset:has-text("Clear")'); pg.wait_for_timeout(200)
         check("setup: clear selection", not pg.query_selector_all('.qs-pick[aria-pressed="true"]'))
     pg.fill('input[placeholder="Your name"]', "Test Person")

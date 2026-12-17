@@ -34,20 +34,20 @@ OUT = ROOT / "examples" / "simulated-cohort"
 SIM = ROOT / "dev" / "simulate"
 WWW = ROOT / "inst" / "app" / "www"
 
-#                          r    sas   git  shiny  soft tools cdisc clin  phase  pkpd  ich  async
+#                          r    sas   git  shiny  soft tools async
 _MEANS = {
-    "Statistical Programming": (0.9, 1.0, 0.3, -0.2, 0.2, 0.9, 1.0, 0.3, 0.1, 0.0, 0.3, 0.2),
-    "Biostatistics":           (0.3, 0.6, -0.7, -0.8, -0.6, 0.4, 0.2, 1.2, 0.9, 0.5, 0.8, 0.0),
-    "Shiny Apps":              (1.0, -0.8, 0.8, 1.3, 0.7, 0.2, -0.3, -0.4, -0.5, -0.7, -0.6, 0.3),
-    "Data Engineering":        (0.4, -0.3, 1.2, -0.2, 1.2, 0.0, 0.0, -0.6, -0.7, -0.8, -0.5, 0.4),
-    "Clinical Data Standards": (0.2, 0.8, -0.3, -0.9, -0.2, 1.2, 1.4, 0.5, 0.3, -0.2, 0.7, 0.1),
-    "Data Science":            (1.1, -0.5, 0.4, 0.5, 0.4, -0.4, -0.6, 0.0, -0.2, 0.2, -0.5, 0.0),
-    "Platform & DevOps":       (-0.2, -0.4, 1.4, 0.0, 1.3, 1.0, -0.3, -0.8, -0.8, -1.0, -0.4, 0.6),
-    "Graduate Programme":      (-0.6, -0.8, -0.9, -1.0, -0.8, -1.1, -1.0, -0.7, -0.6, -0.9, -0.9, -0.5),
-    "Remote Delivery Hub":     (0.3, 0.3, 0.2, -0.3, 0.0, 0.1, 0.4, 0.2, 0.1, 0.0, 0.2, 1.3),
-    "QC & Validation":         (0.5, 0.9, 0.3, -0.4, 1.0, 0.8, 0.8, 0.2, 0.0, 0.1, 0.9, 0.2),
+    "Statistical Programming": (0.9, 1.0, 0.3, -0.2, 0.2, 0.9, 0.2),
+    "Quantitative Analytics":  (0.6, 0.6, -0.4, -0.5, -0.3, 0.4, 0.0),
+    "Shiny Apps":              (1.0, -0.8, 0.8, 1.3, 0.7, 0.2, 0.3),
+    "Data Engineering":        (0.4, -0.3, 1.2, -0.2, 1.2, 0.0, 0.4),
+    "Data Governance":         (0.2, 0.8, -0.3, -0.6, 0.2, 1.2, 0.3),
+    "Data Science":            (1.1, -0.5, 0.4, 0.5, 0.4, -0.4, 0.0),
+    "Platform & DevOps":       (-0.2, -0.4, 1.4, 0.0, 1.3, 1.0, 0.6),
+    "Graduate Programme":      (-0.6, -0.8, -0.9, -1.0, -0.8, -1.1, -0.5),
+    "Remote Delivery Hub":     (0.3, 0.3, 0.2, -0.3, 0.0, 0.1, 1.3),
+    "QC & Validation":         (0.5, 0.9, 0.3, -0.4, 1.0, 0.8, 0.2),
 }
-CATS = ["r", "sas", "git", "shiny", "software", "tools", "cdisc", "clinical", "phases", "pkpd", "ich", "async"]
+CATS = ["r", "sas", "git", "shiny", "software", "tools", "async"]
 TEAMS = [(team, dict(zip(CATS, m))) for team, m in _MEANS.items()]
 # team culture: how generous self-ratings are on top of the persona
 TEAM_BIAS = {"Graduate Programme": 1.0, "Data Science": 0.5, "Shiny Apps": 0.3, "QC & Validation": -0.2}
@@ -285,7 +285,7 @@ class Bot:
         label_to_id = {c["label"]: c["id"] for c in json.loads(pg.evaluate("JSON.stringify(QuantSkill.app.state.bank.categories)"))}
         for el in pg.query_selector_all(".qs-pick"):
             want = label_to_id[el.query_selector(".qs-pick-label").inner_text()] in p["cats"]
-            if (el.get_attribute("aria-pressed") == "true") != want: el.click()
+            if (el.get_attribute("aria-pressed") == "true") != want: el.click(force=True)
         pg.click(f'.qs-seg.is-lg button[data-v="{p["length"]}"]')
         pg.click(".qs-setup-foot .qs-btn")
         pg.wait_for_selector(".qs-rate-card")
