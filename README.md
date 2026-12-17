@@ -94,7 +94,7 @@ qs_results("~/quantskill-results")                # tidy 0-10 scores, 95% interv
 qs_archive("~/quantskill-results", "cohort.tar.gz")
 ```
 
-Development without installing: `pkgload::load_all(); run_app()`. Run unit tests with `devtools::test()` or the full suite (webR + Chromium E2E) via `bash dev/tests/run_all.sh`.
+Development without installing: `pkgload::load_all(); run_app()`. Run unit tests with `devtools::test()` or the full suite (webR + Chromium E2E) via `bash dev/tests/run_all.sh` (regenerating engine fixtures with `node dev/tests/make_engine_fixtures.cjs` requires only Node; run `npm install` in `dev/tests/` for webR or `renv::snapshot()` if you want lockfiles).
 
 ---
 

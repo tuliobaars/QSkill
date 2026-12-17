@@ -2,6 +2,7 @@ path	bytes	md5
 .Rbuildignore	220	e50928a6551361ff0774d86352361141
 .Rprofile	26	57f9047cb06fdbef821b61f49e21406e
 .gitignore	687	b27c1fd4089f8f65f5b89e3bd8f0eb82
+Archive.zip	79274045	83d9d7c7c33952fe545caa7ef4fbd52a
 DESCRIPTION	1228	fc164aa371d5c26e915703138e4d268d
 LICENSE	1067	fc7b2aa5a77a4ae6595c68d02cfe90e6
 NAMESPACE	536	313a04e3d951031e91f25ee51da7c87d
@@ -19,7 +20,7 @@ R/server.R	14006	b7da08be7c35099ff7cb8b7cf2e1fa90
 R/store.R	5820	9d5938bc95b357d1c11a3156a2c574e2
 R/ui.R	1079	4ffe286fb00e77e5a609bc2f1e1e4f52
 R/utils.R	1056	6bfe7d47c823d628e39d9106882b9259
-README.md	5917	4b98b14d5849bc6f50b52acb037ca28a
+README.md	6102	9968976b2ad5de26f204668c6b6647a5
 app.R	703	ec88ae820edc6827286a8364a4c8e6b3
 data-raw/audit_bank.py	5896	fa027c03136b175d7f315dc4c6ce7042
 data-raw/bank_workbook.py	23450	89b3cf231224e79bbaded6a6f96d5a91
@@ -54,7 +55,6 @@ dev/tests/check_package.R	5103	b6710d60026ec5e0ed9f26b4a239a719
 dev/tests/e2e_browser.py	13708	7a8e7ad58da53f677bb7124d15eb9517
 dev/tests/make_engine_fixtures.cjs	3370	4ed119b8a22739563bc25791d3c5ec1c
 dev/tests/mock_json.R	3760	ff4ae79024fb3fae3dcfb0b134bfa88a
-dev/tests/package-lock.json	45898	53542c531fdc26b9b97618900f3273aa
 dev/tests/package.json	245	f00984a0d8c26f342e5db0d30e18ca85
 dev/tests/run_all.sh	2386	0f822e34ac7b594cb255a81ff33c71bf
 dev/tests/sim_engine.cjs	3491	3ca86d05a2657a2308cd731810f58224
@@ -477,7 +477,6 @@ media/QuantSkill_launch_60s_script.txt	1053	dbf831d41c090d5f0ac33d4c810e859a
 media/QuantSkill_teaser_30s.mp4	22489568	16b2e35ace6d927baa77ef7acbe58924
 media/QuantSkill_teaser_30s_poster.png	579591	28cb1bd5d087d633cf9c45dc7efac0c8
 media/README.md	3573	f77f7c5abd868d4f0b8a284a2e54b2af
-renv.lock	188014	df234738b7957fc3f3e12738baf7dd80
 srcjs/css/quantskill.css	87859	8cf51e4773a885c85a378e98cd2ca6da
 srcjs/index.html	1122	4f1b292f600d0cdd5cfda6184cb7707d
 srcjs/js/00-core.js	11514	7cc5b09bf3b61bebab743800fdb04ef3
