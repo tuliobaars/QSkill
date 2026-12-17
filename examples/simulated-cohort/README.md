@@ -75,6 +75,6 @@ Events: *reload* = page closed and reopened (new Shiny session, same browser); *
 
 - `server-results/`: the app's results folder as written on the server (sessions, completed results, PDFs, responses.csv, audit.log)
 - `admin-exports/`: what `qs_results()` (long and wide), `qs_sessions()`, `qs_responses()` and `qs_audit()` return, as CSV
-- `archive/`: the `.tar.gz` produced by `qs_archive()` (also downloadable by admins from the Team page)
+- `qs_archive("examples/simulated-cohort/server-results")`: generates a `.tar.gz` bundle (also downloadable by admins from the Team page)
 - `reports/<team>/`: the PDF each person downloaded; `team-reports/`: team PDFs from the Team page
 - `profiles.csv`: ground truth of the simulation (true 0-10 score per area, persona, self-ratings, events, measured scores)

@@ -105,13 +105,12 @@ examples/demo-results/demo_person_09.json	47692	5a41298406fd010435f4d7b265eca336
 examples/demo-results/demo_person_10.json	49410	b88a7353cad077c64486518ef682581e
 examples/demo-results/demo_person_11.json	48955	9a5e364cdfdeb8cf19c30c80fff9e356
 examples/demo-results/demo_person_12.json	47075	5d164786affc7220a6a132b2c18582c6
-examples/simulated-cohort/README.md	5081	ba529306e1d0eacbaed1c59d42d2b0f1
+examples/simulated-cohort/README.md	5115	7004b035baea22b2063e8dc341225840
 examples/simulated-cohort/admin-exports/audit_log.csv	17040	3d571a118d96414cf1f9065cf853aba0
 examples/simulated-cohort/admin-exports/responses.csv	375420	09b5fe90395b4280dbda935f965cdf2c
 examples/simulated-cohort/admin-exports/results_long.csv	73415	f13868c5370fd2274ef19d5cd2e2d846
 examples/simulated-cohort/admin-exports/results_wide.csv	16082	47dbf2403f7ee2045bf85b8c97edf30c
 examples/simulated-cohort/admin-exports/sessions.csv	12133	31e149555438558c1302761c66ac260e
-examples/simulated-cohort/archive/quantskill-archive-simulated-cohort.tar.gz	3742487	265c179282221eb99caea8b6e0bcd470
 examples/simulated-cohort/profiles.csv	9079	f0617361fc1f2b878e00297d9607a5e6
 examples/simulated-cohort/reports/Data_Engineering/Dev_Varga.pdf	55726	fcdb6cc4f199c746cd43ba76cbae3d37
 examples/simulated-cohort/reports/Data_Engineering/Hugo_Ferreira.pdf	57082	480dfe1c85fa26748bc7dd1d8330a280
